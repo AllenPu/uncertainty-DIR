@@ -48,5 +48,7 @@ define the number of classes
 
 dynamically adjust the bin width of the class
 
+**How can the classification entropy approach to the regression prediction variance?**
+
 
 current loss is : regression loss/NLL, cls loss, cls entropy loss
